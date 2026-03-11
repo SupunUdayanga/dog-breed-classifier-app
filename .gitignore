@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ML model files (too large)
+*.keras
+*.h5
+*.pt
+*.pth
+
+# Dataset
+*.zip
+*.csv
+
+# Flutter build
+build/
+.dart_tool/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
